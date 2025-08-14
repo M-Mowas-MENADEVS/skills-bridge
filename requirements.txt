@@ -1,0 +1,6 @@
+aixplain
+streamlit
+python-dotenv
+PyPDF2
+python-docx
+pandas
